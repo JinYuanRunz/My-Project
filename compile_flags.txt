@@ -1,0 +1,6 @@
+
+-I./thirdparty/glfw/include/
+-L./thirdparty/glfw/lib/
+-I./thirdparty/glad/include
+-I./thirdparty/glm
+-I./thirdparty/imgui/
