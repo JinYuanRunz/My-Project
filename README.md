@@ -1,1 +1,1 @@
-# My-Personal-Nvim
+# My Project
